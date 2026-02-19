@@ -1,0 +1,259 @@
+2026-02-13 11:57:32,065 - INFO - ====== WebDriver manager ======
+2026-02-13 11:57:32,542 - INFO - Get LATEST chromedriver version for google-chrome
+2026-02-13 11:57:32,606 - INFO - Get LATEST chromedriver version for google-chrome
+2026-02-13 11:57:32,655 - INFO - Driver [/Users/mgadhvi/.wdm/drivers/chromedriver/mac64/145.0.7632.67/chromedriver-mac-arm64/chromedriver] found in cache
+2026-02-13 11:57:34,414 - INFO - Browser started for scenario: searching for python on Hacker News
+2026-02-13 11:57:34,863 - INFO - Navigated to https://news.ycombinator.com/
+2026-02-13 11:57:36,220 - INFO - Searched for 'python'
+2026-02-13 11:57:36,238 - INFO - Search results verified! Input value: python
+2026-02-13 12:05:26,619 - INFO - ====== WebDriver manager ======
+2026-02-13 12:05:27,289 - INFO - Get LATEST chromedriver version for google-chrome
+2026-02-13 12:05:27,445 - INFO - Get LATEST chromedriver version for google-chrome
+2026-02-13 12:05:27,513 - INFO - Driver [/Users/mgadhvi/.wdm/drivers/chromedriver/mac64/145.0.7632.67/chromedriver-mac-arm64/chromedriver] found in cache
+2026-02-13 12:05:29,324 - INFO - Browser started for scenario: searching for python on Hacker News
+2026-02-13 12:05:30,083 - INFO - Navigated to https://news.ycombinator.com/
+2026-02-13 12:05:30,436 - INFO - Searched for 'python'
+2026-02-13 12:05:31,079 - INFO - Search results verified! Input value: python
+2026-02-13 12:08:06,544 - INFO - ====== WebDriver manager ======
+2026-02-13 12:08:12,451 - INFO - Get LATEST chromedriver version for google-chrome
+2026-02-13 12:08:12,521 - INFO - Get LATEST chromedriver version for google-chrome
+2026-02-13 12:08:12,570 - INFO - Driver [/Users/mgadhvi/.wdm/drivers/chromedriver/mac64/145.0.7632.67/chromedriver-mac-arm64/chromedriver] found in cache
+2026-02-13 12:08:14,450 - INFO - Browser started for scenario: searching for python on Hacker News
+2026-02-13 12:08:15,202 - INFO - Navigated to https://news.ycombinator.com/
+2026-02-13 12:08:16,106 - INFO - Searched for 'python'
+2026-02-13 12:08:16,122 - INFO - Search results verified! Input value: python
+2026-02-13 12:08:16,234 - INFO - Browser closed for scenario: searching for python on Hacker News
+2026-02-13 12:14:44,289 - INFO - ====== WebDriver manager ======
+2026-02-13 12:14:44,629 - INFO - Get LATEST chromedriver version for google-chrome
+2026-02-13 12:14:44,696 - INFO - Get LATEST chromedriver version for google-chrome
+2026-02-13 12:14:44,744 - INFO - Driver [/Users/mgadhvi/.wdm/drivers/chromedriver/mac64/145.0.7632.67/chromedriver-mac-arm64/chromedriver] found in cache
+2026-02-13 12:14:46,601 - INFO - Browser started for scenario: searching for python on Hacker News
+2026-02-13 12:14:47,360 - INFO - Navigated to https://news.ycombinator.com/
+2026-02-13 12:14:47,708 - INFO - Searched for 'python'
+2026-02-13 12:14:48,309 - INFO - Search results verified! Input value: python
+2026-02-13 12:14:48,416 - INFO - Browser closed for scenario: searching for python on Hacker News
+2026-02-13 12:14:48,416 - INFO - Chromedriver service stopped for scenario: searching for python on Hacker News
+2026-02-13 15:47:22,885 - INFO - ====== WebDriver manager ======
+2026-02-13 15:47:29,077 - INFO - Get LATEST chromedriver version for google-chrome
+2026-02-13 15:47:29,179 - INFO - Get LATEST chromedriver version for google-chrome
+2026-02-13 15:47:29,242 - INFO - Driver [/Users/mgadhvi/.wdm/drivers/chromedriver/mac64/145.0.7632.67/chromedriver-mac-arm64/chromedriver] found in cache
+2026-02-13 15:47:31,923 - INFO - Browser started for scenario: searching for python on Hacker News
+2026-02-13 15:47:32,560 - INFO - Navigated to https://news.ycombinator.com/
+2026-02-13 15:47:34,050 - INFO - Searched for 'python'
+2026-02-13 15:47:34,100 - INFO - Search results verified! Input value: python
+2026-02-13 15:47:34,217 - INFO - Browser closed for scenario: searching for python on Hacker News
+2026-02-13 15:47:34,218 - INFO - Chromedriver service stopped for scenario: searching for python on Hacker News
+2026-02-13 15:49:10,671 - INFO - ====== WebDriver manager ======
+2026-02-13 15:49:11,107 - INFO - Get LATEST chromedriver version for google-chrome
+2026-02-13 15:49:11,170 - INFO - Get LATEST chromedriver version for google-chrome
+2026-02-13 15:49:11,218 - INFO - Driver [/Users/mgadhvi/.wdm/drivers/chromedriver/mac64/145.0.7632.67/chromedriver-mac-arm64/chromedriver] found in cache
+2026-02-13 15:49:12,992 - INFO - Browser started for scenario: searching for python on Hacker News
+2026-02-13 15:49:13,737 - INFO - Navigated to https://news.ycombinator.com/
+2026-02-13 15:49:14,783 - INFO - Searched for 'python'
+2026-02-13 15:49:14,800 - INFO - Search results verified! Input value: python
+2026-02-13 15:49:14,919 - INFO - Browser closed for scenario: searching for python on Hacker News
+2026-02-13 15:49:14,919 - INFO - Chromedriver service stopped for scenario: searching for python on Hacker News
+2026-02-16 10:24:09,916 - INFO - ====== WebDriver manager ======
+2026-02-16 10:24:19,356 - INFO - Get LATEST chromedriver version for google-chrome
+2026-02-16 10:24:19,501 - INFO - Get LATEST chromedriver version for google-chrome
+2026-02-16 10:24:19,565 - INFO - Driver [/Users/mgadhvi/.wdm/drivers/chromedriver/mac64/145.0.7632.76/chromedriver-mac-arm64/chromedriver] found in cache
+2026-02-16 10:24:22,660 - INFO - Browser started for scenario: searching for python on Hacker News
+2026-02-16 10:24:23,394 - INFO - Navigated to https://news.ycombinator.com/
+2026-02-16 10:24:24,290 - INFO - Searched for 'python'
+2026-02-16 10:24:24,358 - INFO - Search results verified! Input value: python
+2026-02-16 10:24:24,474 - INFO - Browser closed for scenario: searching for python on Hacker News
+2026-02-16 10:24:24,474 - INFO - Chromedriver service stopped for scenario: searching for python on Hacker News
+2026-02-16 10:24:24,475 - INFO - ====== WebDriver manager ======
+2026-02-16 10:24:24,673 - INFO - Get LATEST chromedriver version for google-chrome
+2026-02-16 10:24:24,723 - INFO - Get LATEST chromedriver version for google-chrome
+2026-02-16 10:24:24,777 - INFO - Driver [/Users/mgadhvi/.wdm/drivers/chromedriver/mac64/145.0.7632.76/chromedriver-mac-arm64/chromedriver] found in cache
+2026-02-16 10:24:25,760 - INFO - Browser started for scenario: searching for python on Hacker News and clicking the first result
+2026-02-16 10:24:26,212 - INFO - Navigated to https://news.ycombinator.com/
+2026-02-16 10:24:26,335 - INFO - Browser closed for scenario: searching for python on Hacker News and clicking the first result
+2026-02-16 10:24:26,335 - INFO - Chromedriver service stopped for scenario: searching for python on Hacker News and clicking the first result
+2026-02-16 15:31:50,244 - INFO - ====== WebDriver manager ======
+2026-02-16 15:31:50,836 - INFO - Get LATEST chromedriver version for google-chrome
+2026-02-16 15:31:50,905 - INFO - Get LATEST chromedriver version for google-chrome
+2026-02-16 15:31:50,958 - INFO - Driver [/Users/mgadhvi/.wdm/drivers/chromedriver/mac64/145.0.7632.76/chromedriver-mac-arm64/chromedriver] found in cache
+2026-02-16 15:31:53,825 - INFO - Browser started for scenario: searching for python on Hacker News
+2026-02-16 15:31:54,961 - INFO - Navigated to https://news.ycombinator.com/
+2026-02-16 15:31:56,618 - INFO - Searched for 'python'
+2026-02-16 15:31:57,409 - INFO - Search results verified! Input value: python
+2026-02-16 15:31:57,679 - INFO - Browser closed for scenario: searching for python on Hacker News
+2026-02-16 15:31:57,680 - INFO - Chromedriver service stopped for scenario: searching for python on Hacker News
+2026-02-19 13:42:09,802 - INFO - ====== WebDriver manager ======
+2026-02-19 13:42:22,850 - INFO - Get LATEST chromedriver version for google-chrome
+2026-02-19 13:42:23,378 - INFO - Get LATEST chromedriver version for google-chrome
+2026-02-19 13:42:23,771 - INFO - There is no [win64] chromedriver "144.0.7559.133" for browser google-chrome "144.0.7559" in cache
+2026-02-19 13:42:23,772 - INFO - Get LATEST chromedriver version for google-chrome
+2026-02-19 13:42:24,600 - INFO - WebDriver version 144.0.7559.133 selected
+2026-02-19 13:42:24,605 - INFO - Modern chrome version https://storage.googleapis.com/chrome-for-testing-public/144.0.7559.133/win32/chromedriver-win32.zip
+2026-02-19 13:42:24,606 - INFO - About to download new driver from https://storage.googleapis.com/chrome-for-testing-public/144.0.7559.133/win32/chromedriver-win32.zip
+2026-02-19 13:42:24,984 - INFO - Driver downloading response is 200
+2026-02-19 13:42:29,162 - INFO - Get LATEST chromedriver version for google-chrome
+2026-02-19 13:42:29,596 - INFO - Driver has been saved in cache [C:\Users\ccaedr0\.wdm\drivers\chromedriver\win64\144.0.7559.133]
+2026-02-19 13:42:32,926 - INFO - Browser started for scenario: Successsfully login
+2026-02-19 13:42:35,954 - INFO - Browser closed for scenario: Successsfully login
+2026-02-19 13:42:35,954 - INFO - Chromedriver service stopped for scenario: Successsfully login
+2026-02-19 13:42:35,956 - INFO - ====== WebDriver manager ======
+2026-02-19 13:42:42,681 - INFO - Get LATEST chromedriver version for google-chrome
+2026-02-19 13:42:43,009 - INFO - Get LATEST chromedriver version for google-chrome
+2026-02-19 13:42:43,346 - INFO - Driver [C:\Users\ccaedr0\.wdm\drivers\chromedriver\win64\144.0.7559.133\chromedriver-win32/chromedriver.exe] found in cache
+2026-02-19 13:42:44,735 - INFO - Browser started for scenario: userinvalid login
+2026-02-19 13:42:47,342 - INFO - Browser closed for scenario: userinvalid login
+2026-02-19 13:42:47,343 - INFO - Chromedriver service stopped for scenario: userinvalid login
+2026-02-19 13:42:47,346 - INFO - ====== WebDriver manager ======
+2026-02-19 13:42:53,665 - INFO - Get LATEST chromedriver version for google-chrome
+2026-02-19 13:42:53,989 - INFO - Get LATEST chromedriver version for google-chrome
+2026-02-19 13:42:54,299 - INFO - Driver [C:\Users\ccaedr0\.wdm\drivers\chromedriver\win64\144.0.7559.133\chromedriver-win32/chromedriver.exe] found in cache
+2026-02-19 13:42:55,713 - INFO - Browser started for scenario: searching for python on Hacker News
+2026-02-19 13:42:56,510 - INFO - Navigated to https://news.ycombinator.com/
+2026-02-19 13:42:58,454 - INFO - Searched for 'python'
+2026-02-19 13:42:58,578 - INFO - Search results verified! Input value: python
+2026-02-19 13:43:00,713 - INFO - Browser closed for scenario: searching for python on Hacker News
+2026-02-19 13:43:00,713 - INFO - Chromedriver service stopped for scenario: searching for python on Hacker News
+2026-02-19 13:47:44,471 - INFO - ====== WebDriver manager ======
+2026-02-19 13:47:51,937 - INFO - Get LATEST chromedriver version for google-chrome
+2026-02-19 13:47:52,392 - INFO - Get LATEST chromedriver version for google-chrome
+2026-02-19 13:47:52,815 - INFO - Driver [C:\Users\ccaedr0\.wdm\drivers\chromedriver\win64\144.0.7559.133\chromedriver-win32/chromedriver.exe] found in cache
+2026-02-19 13:47:54,360 - INFO - Browser started for scenario: Successsfully login
+2026-02-19 13:47:57,123 - INFO - Browser closed for scenario: Successsfully login
+2026-02-19 13:47:57,124 - INFO - Chromedriver service stopped for scenario: Successsfully login
+2026-02-19 13:47:57,127 - INFO - ====== WebDriver manager ======
+2026-02-19 13:48:03,470 - INFO - Get LATEST chromedriver version for google-chrome
+2026-02-19 13:48:03,791 - INFO - Get LATEST chromedriver version for google-chrome
+2026-02-19 13:48:04,112 - INFO - Driver [C:\Users\ccaedr0\.wdm\drivers\chromedriver\win64\144.0.7559.133\chromedriver-win32/chromedriver.exe] found in cache
+2026-02-19 13:48:05,526 - INFO - Browser started for scenario: userinvalid login
+2026-02-19 13:48:08,272 - INFO - Browser closed for scenario: userinvalid login
+2026-02-19 13:48:08,273 - INFO - Chromedriver service stopped for scenario: userinvalid login
+2026-02-19 13:48:08,276 - INFO - ====== WebDriver manager ======
+2026-02-19 13:48:14,857 - INFO - Get LATEST chromedriver version for google-chrome
+2026-02-19 13:48:15,204 - INFO - Get LATEST chromedriver version for google-chrome
+2026-02-19 13:48:15,532 - INFO - Driver [C:\Users\ccaedr0\.wdm\drivers\chromedriver\win64\144.0.7559.133\chromedriver-win32/chromedriver.exe] found in cache
+2026-02-19 13:48:16,969 - INFO - Browser started for scenario: searching for python on Hacker News
+2026-02-19 13:48:17,747 - INFO - Navigated to https://news.ycombinator.com/
+2026-02-19 13:48:17,857 - INFO - Searched for 'python'
+2026-02-19 13:48:19,827 - INFO - Search results verified! Input value: python
+2026-02-19 13:48:22,003 - INFO - Browser closed for scenario: searching for python on Hacker News
+2026-02-19 13:48:22,003 - INFO - Chromedriver service stopped for scenario: searching for python on Hacker News
+2026-02-19 13:48:46,672 - INFO - ====== WebDriver manager ======
+2026-02-19 13:48:53,301 - INFO - Get LATEST chromedriver version for google-chrome
+2026-02-19 13:48:53,632 - INFO - Get LATEST chromedriver version for google-chrome
+2026-02-19 13:48:53,957 - INFO - Driver [C:\Users\ccaedr0\.wdm\drivers\chromedriver\win64\144.0.7559.133\chromedriver-win32/chromedriver.exe] found in cache
+2026-02-19 13:48:55,308 - INFO - Browser started for scenario: Successsfully login
+2026-02-19 13:48:58,118 - INFO - Browser closed for scenario: Successsfully login
+2026-02-19 13:48:58,118 - INFO - Chromedriver service stopped for scenario: Successsfully login
+2026-02-19 13:48:58,120 - INFO - ====== WebDriver manager ======
+2026-02-19 13:49:04,367 - INFO - Get LATEST chromedriver version for google-chrome
+2026-02-19 13:49:04,684 - INFO - Get LATEST chromedriver version for google-chrome
+2026-02-19 13:49:04,997 - INFO - Driver [C:\Users\ccaedr0\.wdm\drivers\chromedriver\win64\144.0.7559.133\chromedriver-win32/chromedriver.exe] found in cache
+2026-02-19 13:49:06,345 - INFO - Browser started for scenario: userinvalid login
+2026-02-19 13:49:09,215 - INFO - Browser closed for scenario: userinvalid login
+2026-02-19 13:49:09,216 - INFO - Chromedriver service stopped for scenario: userinvalid login
+2026-02-19 13:49:09,219 - INFO - ====== WebDriver manager ======
+2026-02-19 13:49:15,786 - INFO - Get LATEST chromedriver version for google-chrome
+2026-02-19 13:49:16,108 - INFO - Get LATEST chromedriver version for google-chrome
+2026-02-19 13:49:16,427 - INFO - Driver [C:\Users\ccaedr0\.wdm\drivers\chromedriver\win64\144.0.7559.133\chromedriver-win32/chromedriver.exe] found in cache
+2026-02-19 13:49:17,904 - INFO - Browser started for scenario: searching for python on Hacker News
+2026-02-19 13:49:18,766 - INFO - Navigated to https://news.ycombinator.com/
+2026-02-19 13:49:20,746 - INFO - Searched for 'python'
+2026-02-19 13:49:20,769 - INFO - Search results verified! Input value: python
+2026-02-19 13:49:22,928 - INFO - Browser closed for scenario: searching for python on Hacker News
+2026-02-19 13:49:22,929 - INFO - Chromedriver service stopped for scenario: searching for python on Hacker News
+2026-02-19 13:50:22,388 - INFO - ====== WebDriver manager ======
+2026-02-19 13:50:28,891 - INFO - Get LATEST chromedriver version for google-chrome
+2026-02-19 13:50:29,222 - INFO - Get LATEST chromedriver version for google-chrome
+2026-02-19 13:50:29,551 - INFO - Driver [C:\Users\ccaedr0\.wdm\drivers\chromedriver\win64\144.0.7559.133\chromedriver-win32/chromedriver.exe] found in cache
+2026-02-19 13:50:31,078 - INFO - Browser started for scenario: Successsfully login
+2026-02-19 13:50:34,022 - INFO - Browser closed for scenario: Successsfully login
+2026-02-19 13:50:34,023 - INFO - Chromedriver service stopped for scenario: Successsfully login
+2026-02-19 13:50:34,024 - INFO - ====== WebDriver manager ======
+2026-02-19 13:50:40,617 - INFO - Get LATEST chromedriver version for google-chrome
+2026-02-19 13:50:40,939 - INFO - Get LATEST chromedriver version for google-chrome
+2026-02-19 13:50:41,248 - INFO - Driver [C:\Users\ccaedr0\.wdm\drivers\chromedriver\win64\144.0.7559.133\chromedriver-win32/chromedriver.exe] found in cache
+2026-02-19 13:50:42,643 - INFO - Browser started for scenario: userinvalid login
+2026-02-19 13:50:45,448 - INFO - Browser closed for scenario: userinvalid login
+2026-02-19 13:50:45,450 - INFO - Chromedriver service stopped for scenario: userinvalid login
+2026-02-19 13:50:45,452 - INFO - ====== WebDriver manager ======
+2026-02-19 13:50:52,038 - INFO - Get LATEST chromedriver version for google-chrome
+2026-02-19 13:50:52,448 - INFO - Get LATEST chromedriver version for google-chrome
+2026-02-19 13:50:52,785 - INFO - Driver [C:\Users\ccaedr0\.wdm\drivers\chromedriver\win64\144.0.7559.133\chromedriver-win32/chromedriver.exe] found in cache
+2026-02-19 13:50:54,148 - INFO - Browser started for scenario: searching for python on Hacker News
+2026-02-19 13:50:54,924 - INFO - Navigated to https://news.ycombinator.com/
+2026-02-19 13:50:55,019 - INFO - Searched for 'python'
+2026-02-19 13:50:56,938 - INFO - Search results verified! Input value: python
+2026-02-19 13:50:59,116 - INFO - Browser closed for scenario: searching for python on Hacker News
+2026-02-19 13:50:59,117 - INFO - Chromedriver service stopped for scenario: searching for python on Hacker News
+2026-02-19 13:57:12,543 - INFO - ====== WebDriver manager ======
+2026-02-19 13:57:20,657 - INFO - Get LATEST chromedriver version for google-chrome
+2026-02-19 13:57:21,076 - INFO - Get LATEST chromedriver version for google-chrome
+2026-02-19 13:57:21,510 - INFO - Driver [C:\Users\ccaedr0\.wdm\drivers\chromedriver\win64\144.0.7559.133\chromedriver-win32/chromedriver.exe] found in cache
+2026-02-19 13:57:23,023 - INFO - Browser started for scenario: Successsfully login
+2026-02-19 13:57:25,933 - INFO - Browser closed for scenario: Successsfully login
+2026-02-19 13:57:25,934 - INFO - Chromedriver service stopped for scenario: Successsfully login
+2026-02-19 13:57:25,936 - INFO - ====== WebDriver manager ======
+2026-02-19 13:57:32,174 - INFO - Get LATEST chromedriver version for google-chrome
+2026-02-19 13:57:32,517 - INFO - Get LATEST chromedriver version for google-chrome
+2026-02-19 13:57:32,835 - INFO - Driver [C:\Users\ccaedr0\.wdm\drivers\chromedriver\win64\144.0.7559.133\chromedriver-win32/chromedriver.exe] found in cache
+2026-02-19 13:57:34,253 - INFO - Browser started for scenario: userinvalid login
+2026-02-19 13:57:37,032 - INFO - Browser closed for scenario: userinvalid login
+2026-02-19 13:57:37,033 - INFO - Chromedriver service stopped for scenario: userinvalid login
+2026-02-19 13:57:37,035 - INFO - ====== WebDriver manager ======
+2026-02-19 13:57:43,620 - INFO - Get LATEST chromedriver version for google-chrome
+2026-02-19 13:57:43,946 - INFO - Get LATEST chromedriver version for google-chrome
+2026-02-19 13:57:44,310 - INFO - Driver [C:\Users\ccaedr0\.wdm\drivers\chromedriver\win64\144.0.7559.133\chromedriver-win32/chromedriver.exe] found in cache
+2026-02-19 13:57:45,665 - INFO - Browser started for scenario: searching for python on Hacker News
+2026-02-19 13:57:46,434 - INFO - Navigated to https://news.ycombinator.com/
+2026-02-19 13:57:48,393 - INFO - Searched for 'python'
+2026-02-19 13:57:48,415 - INFO - Search results verified! Input value: python
+2026-02-19 13:57:50,549 - INFO - Browser closed for scenario: searching for python on Hacker News
+2026-02-19 13:57:50,549 - INFO - Chromedriver service stopped for scenario: searching for python on Hacker News
+2026-02-19 14:00:03,935 - INFO - ====== WebDriver manager ======
+2026-02-19 14:00:10,872 - INFO - Get LATEST chromedriver version for google-chrome
+2026-02-19 14:00:11,284 - INFO - Get LATEST chromedriver version for google-chrome
+2026-02-19 14:00:11,737 - INFO - Driver [C:\Users\ccaedr0\.wdm\drivers\chromedriver\win64\144.0.7559.133\chromedriver-win32/chromedriver.exe] found in cache
+2026-02-19 14:00:13,323 - INFO - Browser started for scenario: Successsfully login
+2026-02-19 14:00:16,247 - INFO - Chromedriver service stopped for scenario: Successsfully login
+2026-02-19 14:00:16,250 - INFO - ====== WebDriver manager ======
+2026-02-19 14:00:23,657 - INFO - Get LATEST chromedriver version for google-chrome
+2026-02-19 14:00:23,989 - INFO - Get LATEST chromedriver version for google-chrome
+2026-02-19 14:00:24,308 - INFO - Driver [C:\Users\ccaedr0\.wdm\drivers\chromedriver\win64\144.0.7559.133\chromedriver-win32/chromedriver.exe] found in cache
+2026-02-19 14:00:25,702 - INFO - Browser started for scenario: userinvalid login
+2026-02-19 14:00:28,483 - INFO - Chromedriver service stopped for scenario: userinvalid login
+2026-02-19 14:00:28,488 - INFO - ====== WebDriver manager ======
+2026-02-19 14:00:35,066 - INFO - Get LATEST chromedriver version for google-chrome
+2026-02-19 14:00:35,389 - INFO - Get LATEST chromedriver version for google-chrome
+2026-02-19 14:00:35,716 - INFO - Driver [C:\Users\ccaedr0\.wdm\drivers\chromedriver\win64\144.0.7559.133\chromedriver-win32/chromedriver.exe] found in cache
+2026-02-19 14:00:37,075 - INFO - Browser started for scenario: searching for python on Hacker News
+2026-02-19 14:00:37,870 - INFO - Navigated to https://news.ycombinator.com/
+2026-02-19 14:00:37,973 - INFO - Searched for 'python'
+2026-02-19 14:00:39,909 - INFO - Search results verified! Input value: python
+2026-02-19 14:00:41,982 - INFO - Chromedriver service stopped for scenario: searching for python on Hacker News
+2026-02-19 14:08:31,245 - INFO - ====== WebDriver manager ======
+2026-02-19 14:08:44,639 - INFO - Get LATEST chromedriver version for google-chrome
+2026-02-19 14:08:45,012 - INFO - Get LATEST chromedriver version for google-chrome
+2026-02-19 14:08:45,347 - INFO - Driver [C:\Users\ccaedr0\.wdm\drivers\chromedriver\win64\144.0.7559.133\chromedriver-win32/chromedriver.exe] found in cache
+2026-02-19 14:08:46,775 - INFO - Browser started for scenario: Successsfully login
+2026-02-19 14:08:47,464 - INFO - ====== WebDriver manager ======
+2026-02-19 14:08:54,131 - INFO - Get LATEST chromedriver version for google-chrome
+2026-02-19 14:08:54,650 - INFO - Get LATEST chromedriver version for google-chrome
+2026-02-19 14:08:55,094 - INFO - Driver [C:\Users\ccaedr0\.wdm\drivers\chromedriver\win64\144.0.7559.133\chromedriver-win32/chromedriver.exe] found in cache
+2026-02-19 14:08:58,695 - INFO - Browser started for scenario: userinvalid login
+2026-02-19 14:08:59,340 - INFO - ====== WebDriver manager ======
+2026-02-19 14:09:05,842 - INFO - Get LATEST chromedriver version for google-chrome
+2026-02-19 14:09:06,196 - INFO - Get LATEST chromedriver version for google-chrome
+2026-02-19 14:09:06,515 - INFO - Driver [C:\Users\ccaedr0\.wdm\drivers\chromedriver\win64\144.0.7559.133\chromedriver-win32/chromedriver.exe] found in cache
+2026-02-19 14:09:07,920 - INFO - Browser started for scenario: searching for python on Hacker News
+2026-02-19 14:09:08,721 - INFO - Navigated to https://news.ycombinator.com/
+2026-02-19 14:09:09,072 - INFO - Searched for 'python'
+2026-02-19 14:09:12,287 - INFO - Search results verified! Input value: python
+2026-02-19 14:11:07,070 - INFO - ====== WebDriver manager ======
+2026-02-19 14:11:14,879 - INFO - Get LATEST chromedriver version for google-chrome
+2026-02-19 14:11:15,289 - INFO - Get LATEST chromedriver version for google-chrome
+2026-02-19 14:11:15,608 - INFO - Driver [C:\Users\ccaedr0\.wdm\drivers\chromedriver\win64\144.0.7559.133\chromedriver-win32/chromedriver.exe] found in cache
+2026-02-19 14:11:17,023 - INFO - Browser started for scenario: Successsfully login
+2026-02-19 14:11:17,826 - INFO - ====== WebDriver manager ======
+2026-02-19 14:11:24,895 - INFO - Get LATEST chromedriver version for google-chrome
+2026-02-19 14:11:25,280 - INFO - Get LATEST chromedriver version for google-chrome
+2026-02-19 14:11:25,601 - INFO - Driver [C:\Users\ccaedr0\.wdm\drivers\chromedriver\win64\144.0.7559.133\chromedriver-win32/chromedriver.exe] found in cache
+2026-02-19 14:11:29,289 - INFO - Browser started for scenario: userinvalid login
